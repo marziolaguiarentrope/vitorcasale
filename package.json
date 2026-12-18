@@ -1,0 +1,13 @@
+{
+  "name": "vitor-casale-psicologia",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Site estático e blog de Vitor Casale, psicólogo clínico.",
+  "scripts": {
+    "dev": "python -m http.server 4173 --bind 127.0.0.1",
+    "start": "python -m http.server 4173 --bind 127.0.0.1",
+    "build": "python scripts/build.py",
+    "illustrations": "python scripts/illustrations.py",
+    "check": "python scripts/check.py"
+  }
+}

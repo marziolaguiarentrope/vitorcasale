@@ -1,0 +1,90 @@
+# Vitor Casale · Psicologia
+
+Site institucional e blog em HTML, CSS e JavaScript, sem dependências de execução. Os HTMLs gerados podem ser hospedados em qualquer serviço de sites estáticos.
+
+## Prévia local
+
+Na pasta vitorcasale, rode npm run dev ou python -m http.server 4173 --bind 127.0.0.1. Abra http://127.0.0.1:4173.
+
+Python 3.10+ é usado apenas no servidor local e na geração. A hospedagem não precisa de Python ou Node.
+
+## Editar
+
+- templates/home.html: página inicial.
+- templates/base.html: navegação, logo original, rodapé e metadados.
+- assets/styles.css e assets/site.js: base visual, navegação, blog e Instagram.
+- assets/neko.css e assets/neko.js: composição baseada no Neko, transições de rolagem, abas e diagrama circular.
+- templates/faq.html: página dedicada às dúvidas frequentes.
+- content/site.json: WhatsApp e Instagram.
+- content/articles.json: artigos e referências do blog.
+- content/instagram.json: seleção de publicações reais, suas capas e links diretos.
+
+Depois de editar, rode npm run build e npm run check. Não edite diretamente os HTMLs gerados; o build os substitui. A página inicial destaca a leitura sobre a primeira sessão; as seis leituras aparecem no blog. A busca combina título, descrição e categoria, ignora acentos e pode ser usada junto do filtro de tema.
+
+As seis leituras são propostas editoriais e precisam da revisão de Vitor antes da publicação. Não foram apresentadas como artigos assinados por ele. O telefone, endereço e CRP foram preservados do site anterior; o Instagram foi informado pelo responsável.
+
+## Marca original
+
+A logo é a imagem original teste (4).png, preservada sem modificação. assets/logo-vitor-casale.webp contém a mesma arte, com recorte exclusivo das margens transparentes e redução proporcional para a web. Não há redesenho, nova assinatura ou alteração das cores. O favicon também utiliza o símbolo que já faz parte dessa arte.
+
+## Instagram
+
+A seção incorpora quatro publicações reais do perfil público [@psi.vitorcasale](https://www.instagram.com/psi.vitorcasale/), selecionadas nesta revisão:
+
+- [FOMO e desconexão](https://www.instagram.com/psi.vitorcasale/p/Dd1hJaclpc7/)
+- [Sensação de ser uma fraude](https://www.instagram.com/psi.vitorcasale/p/DPT1uWRDRMv/)
+- [Mindfulness e momento presente](https://www.instagram.com/psi.vitorcasale/p/DPgy0VljVH1/)
+- [IA na terapia](https://www.instagram.com/psi.vitorcasale/p/DOGqUoTjYlc/)
+
+A exibição usa o blockquote instagram-media e o script oficial https://www.instagram.com/embed.js, que renderiza o post dentro do site com a interface do Instagram. As capas locais originais são mantidas como prévia durante o carregamento e como alternativa se o serviço estiver indisponível.
+
+É uma seleção fixa de posts, sem atualização automática do feed. O script oficial é solicitado apenas quando a seção se aproxima da área visível e não exige token no código do site. A interface e a disponibilidade do conteúdo são controladas pelo Instagram. As setas da seção permitem navegar entre as quatro caixas; as interações internas são as disponibilizadas pela incorporação oficial. Para trocar os posts, edite content/instagram.json. A política de privacidade informa a conexão com a Meta.
+
+## Direção visual e imagens
+
+A estrutura da página inicial acompanha a referência [Neko Health](https://www.nekohealth.com/us/en): abertura central, imagem que se retrai ao rolar, fundos em azul claro, quatro cartões fotográficos, seção fixa com abas, diagrama circular e rodapé em duas cores. O código foi implementado para este projeto. Os títulos usam Lora, conforme solicitado; a interface usa IBM Plex Sans.
+
+A paleta foi ajustada para o azul claro #c5dbf4, extraído das áreas de fundo da referência de marca enviada pelo responsável. Essa cor substitui o amarelo nos serviços, no brilho do diagrama, no contato e no rodapé. Os degradês dos botões acompanham a família azul.
+
+Após a comparação, foram aplicados os ajustes solicitados: fotografia de árvores na abertura, logo original sem fundo ou card, navegação centralizada no header, nova seleção fotográfica e mapa real incorporado no cartão presencial. Não há foto ou marca do Neko renderizada nas páginas.
+
+Fotografias ilustrativas; não representam pacientes ou o consultório do Vitor:
+
+- Abertura: [Johannes Plenio, Unsplash](https://unsplash.com/photos/brown-trees-on-forest-during-daytime-Arm745jvlhc), sob a [licença Unsplash](https://unsplash.com/license). Arquivos forest-light.webp e forest-light-mobile.webp.
+- Reflexão: [Anastasiia Chaikovska, Pexels](https://www.pexels.com/photo/a-portrait-of-a-woman-in-sunlight-17490386/), arquivo photo-reflexao.webp.
+- Escrita: [Kevin Malik, Pexels](https://www.pexels.com/photo/a-person-writing-on-a-journal-9032498/), arquivo photo-escrita.webp.
+- Vínculos: [Mizuno K, Pexels](https://www.pexels.com/photo/two-friends-talking-on-walk-in-park-12886718/), arquivo photo-vinculos.webp.
+- Escuta: [SHVETS production, Pexels](https://www.pexels.com/photo/crop-psychologist-taking-notes-during-appointment-7176026/), arquivo photo-escuta.webp.
+- Online: [Matilda Wormwood, Pexels](https://www.pexels.com/photo/woman-using-laptop-doing-a-video-call-4099096/), arquivo photo-online.webp.
+- Pausa: [Huỳnh Như Mavi, Pexels](https://www.pexels.com/photo/pensive-woman-reading-by-a-sunlit-window-37129606/), arquivo photo-pausa.webp.
+
+As fotos do Pexels são disponibilizadas sob a [licença Pexels](https://www.pexels.com/license/), foram otimizadas em WebP e têm enquadramento definido para cada área. O retrato do Vitor e as capas do Instagram são os originais.
+
+O mapa do Google usa o endereço preservado do site anterior: Rua Maestro Andrelino Vieira, 27, São Carlos, SP. Não exige chave no site; o link “Como chegar” continua disponível fora do mapa.
+
+### Capas do blog
+
+Cada artigo tem uma fotografia própria, diferente das imagens dos serviços na página inicial. O mesmo arquivo acompanha o artigo na listagem, nas recomendações e na página de leitura. O destaque da primeira sessão na home também usa a capa correspondente.
+
+- Ansiedade: quando a mente não desacelera: [Timur Weber, Pexels](https://www.pexels.com/photo/stressed-man-holding-his-head-8560849/), arquivo blog-ansiedade.webp.
+- Por que descansar também pode ser difícil?: [Tima Miroshnichenko, Pexels](https://www.pexels.com/photo/a-woman-lying-on-the-gray-couch-with-her-eyes-closed-4963058/), arquivo blog-descanso.webp.
+- Dizer ‘não’ também faz parte de se relacionar: [SHVETS production, Pexels](https://www.pexels.com/photo/a-man-and-a-woman-sitting-on-gray-sofa-7176127/), arquivo blog-limites.webp.
+- TCC: o que acontece além de ‘pensar positivo’: [SHVETS production, Pexels](https://www.pexels.com/photo/female-talking-with-psychologist-during-session-7176296/), arquivo blog-tcc.webp.
+- Sua primeira sessão de terapia, sem roteiro pronto: [Alex Green, Pexels](https://www.pexels.com/photo/crop-ethnic-client-discussing-problems-with-anonymous-psychologist-5699431/), arquivo blog-primeira-sessao.webp.
+- E se um pensamento não fosse a história inteira?: [Beyzanur K., Pexels](https://www.pexels.com/photo/mirror-reflection-of-face-26078332/), arquivo blog-pensamentos.webp.
+
+As imagens são ilustrativas, sob a licença Pexels já indicada acima. Arquivos, créditos, dimensões e ponto de enquadramento ficam em content/articles.json.
+
+## Publicação
+
+Publique index.html, duvidas.html, privacidade.html, 404.html, assets/ e blog/. Não publique templates/, scripts/, content/ ou index.original.html. A cópia index.original.html preserva o site anterior à primeira revisão.
+
+Preencha site_url em content/site.json e rode o build para gerar um sitemap com o domínio real. Não foi usado domínio fictício. Configure 404.html como página de erro no provedor. Se hospedar em subpasta, adapte os caminhos absolutos de 404.html.
+
+Não houve implantação pública. O WhatsApp é aberto com uma mensagem sugerida; o visitante decide se deseja enviá-la.
+
+## Verificações
+
+npm run check valida páginas, links e âncoras internas, recursos locais, IDs, títulos principais, textos alternativos e proteção dos links externos. node --check assets/site.js e node --check assets/neko.js validam a sintaxe do JavaScript.
+
+A revisão em navegador cobre menu móvel, seção de Instagram, carregamento das capas, busca combinada com filtros, estado vazio, acesso a artigos e leitura responsiva.
