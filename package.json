@@ -3,11 +3,15 @@
   "private": true,
   "version": "2.0.0",
   "description": "Site estático e blog de Vitor Casale, psicólogo clínico.",
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
-    "dev": "python -m http.server 4173 --bind 127.0.0.1",
-    "start": "python -m http.server 4173 --bind 127.0.0.1",
-    "build": "python scripts/build.py",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs --dev",
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
     "illustrations": "python scripts/illustrations.py",
-    "check": "python scripts/check.py"
+    "check": "node scripts/check.mjs",
+    "test": "node --test scripts/deployment.test.mjs"
   }
 }

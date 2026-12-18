@@ -4,13 +4,16 @@ Site institucional e blog em HTML, CSS e JavaScript, sem dependências de execu�
 
 ## Prévia local
 
-Na pasta vitorcasale, rode npm run dev ou python -m http.server 4173 --bind 127.0.0.1. Abra http://127.0.0.1:4173.
+Na pasta vitorcasale, rode npm run dev. O comando gera o site e abre o servidor local em http://127.0.0.1:4173. Se essa porta estiver em uso, encerre o servidor anterior ou defina outra variável PORT.
 
-Python 3.10+ é usado apenas no servidor local e na geração. A hospedagem não precisa de Python ou Node.
+O build, a validação e o servidor usam Node.js 22, sem dependências externas. Python não é necessário no deploy. A hospedagem estática utiliza apenas o conteúdo de dist/. O comando antigo python scripts/build.py continua como atalho para o build em Node.
 
 ## Editar
 
 - templates/home.html: página inicial.
+- scripts/build.mjs: gerador das páginas e do diretório público dist/.
+- scripts/serve.mjs: servidor de produção que atende apenas dist/.
+- templates/contact.html, templates/icons.svg, templates/privacy.html e templates/404.html: fragmentos e páginas auxiliares.
 - templates/base.html: navegação, logo original, rodapé e metadados.
 - assets/styles.css e assets/site.js: base visual, navegação, blog e Instagram.
 - assets/neko.css e assets/neko.js: composição baseada no Neko, transições de rolagem, abas e diagrama circular.
@@ -77,14 +80,24 @@ As imagens são ilustrativas, sob a licença Pexels já indicada acima. Arquivos
 
 ## Publicação
 
-Publique index.html, duvidas.html, privacidade.html, 404.html, assets/ e blog/. Não publique templates/, scripts/, content/ ou index.original.html. A cópia index.original.html preserva o site anterior à primeira revisão.
+Rode npm run build e publique somente o conteúdo de dist/. A pasta contém as 11 páginas e os recursos realmente utilizados. Os templates, conteúdo-fonte, scripts, imagens de referência, arquivos de revisão e index.original.html ficam fora do diretório público. dist/ é gerado a cada build e não deve ser enviado ao Git.
 
 Preencha site_url em content/site.json e rode o build para gerar um sitemap com o domínio real. Não foi usado domínio fictício. Configure 404.html como página de erro no provedor. Se hospedar em subpasta, adapte os caminhos absolutos de 404.html.
 
 Não houve implantação pública. O WhatsApp é aberto com uma mensagem sugerida; o visitante decide se deseja enviá-la.
 
+### Vercel pelo Git
+
+O vercel.json já define Framework Other, Build Command npm run build e Output Directory dist. A raiz do projeto é a pasta que contém package.json. Envie as alterações para o repositório e refaça o deploy. A Vercel publica dist como site estático.
+
+### Railway e outros serviços Node
+
+Use Build Command npm run build e Start Command npm start. O servidor escuta em 0.0.0.0 e usa a variável PORT fornecida pela plataforma. O health check é /. O diretório público é dist; arquivos de código-fonte não são servidos. Após o deploy no Railway, gere um domínio em Settings → Networking → Public Networking → Generate Domain. Veja a [documentação do Railway](https://docs.railway.com/networking/public-networking).
+
+O package-lock.json permite instalar com npm ci. O deploy não executa Python. npm run illustrations é apenas uma ferramenta opcional de manutenção das ilustrações antigas, fora do fluxo de publicação.
+
 ## Verificações
 
-npm run check valida páginas, links e âncoras internas, recursos locais, IDs, títulos principais, textos alternativos e proteção dos links externos. node --check assets/site.js e node --check assets/neko.js validam a sintaxe do JavaScript.
+npm run check valida as páginas da raiz e de dist/, links e âncoras internas, recursos locais, IDs, títulos principais, textos alternativos e proteção dos links externos. npm test verifica o servidor, diretórios e artigos, imagens, respostas HEAD e 404, cache HTTP, bloqueio do código-fonte e escuta em PORT/0.0.0.0. node --check assets/site.js e node --check assets/neko.js validam a sintaxe do JavaScript.
 
 A revisão em navegador cobre menu móvel, seção de Instagram, carregamento das capas, busca combinada com filtros, estado vazio, acesso a artigos e leitura responsiva.
