@@ -1,11 +1,14 @@
-import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = join(ROOT, 'dist');
 const site = JSON.parse(readFileSync(join(ROOT, 'content/site.json'), 'utf8'));
-const articles = JSON.parse(readFileSync(join(ROOT, 'content/articles.json'), 'utf8'));
+const articleDirectory = join(ROOT, 'content/articles');
+const newArticles = readdirSync(articleDirectory).filter(name => name.endsWith('.json')).sort().map(name => JSON.parse(readFileSync(join(articleDirectory, name), 'utf8')));
+const articles = [...newArticles, ...JSON.parse(readFileSync(join(ROOT, 'content/articles.json'), 'utf8'))];
+if (new Set(articles.map(article => article.slug)).size !== articles.length) throw new Error('Article slugs must be unique.');
 const posts = JSON.parse(readFileSync(join(ROOT, 'content/instagram.json'), 'utf8'));
 const whatsapp = `https://wa.me/${site.whatsapp}?${new URLSearchParams({ text: site.whatsapp_message })}`;
 const documents = new Map();
@@ -26,7 +29,7 @@ function instagramCard(post) {
         <div class="instagram-placeholder">
           <a class="instagram-post-author" href="${url}" target="_blank" rel="noopener noreferrer"><img src="assets/vitor-casale.webp" alt="" width="32" height="32" loading="lazy"><span>psi.vitorcasale</span><svg class="icon brand-icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
           <a href="${url}" target="_blank" rel="noopener noreferrer" aria-label="Ver publicação: ${title}"><img class="instagram-post-image" src="assets/${escape(post.image)}" alt="${escape(post.alt)}" width="512" height="640" loading="lazy"></a>
-          <a class="instagram-post-link" href="${url}" target="_blank" rel="noopener noreferrer">Ver esta publicação no Instagram <span aria-hidden="true">↗</span></a>
+          <a class="instagram-post-link" href="${url}" target="_blank" rel="noopener noreferrer">Ver esta publicação no Instagram <span aria-hidden="true"><svg class="arrow-icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg></span></a>
         </div>
       </blockquote>
     </article>`;
@@ -39,7 +42,7 @@ function card(article, root, searchable = false) {
   return `<article class="article-card"${data}>
       <a class="article-card-photo" href="${url}" tabindex="-1" aria-hidden="true"><img src="${root}assets/${escape(article.image)}" alt="" width="${article.image_width ?? 1600}" height="${article.image_height ?? 1067}" style="object-position:${escape(article.image_position ?? '50% 42%')}" loading="lazy"></a>
       <div class="article-meta"><span class="category">${escape(article.category)}</span><span class="meta-dot" aria-hidden="true"></span><span>${readTime(article)} min de leitura</span></div>
-      <h3><a href="${url}">${title}</a></h3><p>${escape(article.description)}</p><a class="text-link" href="${url}" aria-label="Ler artigo: ${title}">Ler artigo <span class="arrow" aria-hidden="true">↗</span></a>
+      <h3><a href="${url}">${title}</a></h3><p>${escape(article.description)}</p><a class="text-link" href="${url}" aria-label="Ler artigo: ${title}">Ler artigo <span class="arrow" aria-hidden="true"><svg class="arrow-icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg></span></a>
     </article>`;
 }
 
@@ -61,9 +64,9 @@ const blog = replace(template('blog.html'), { FILTERS: filters, COUNT: articles.
 documents.set('blog/index.html', page(blog, 'Blog · Psicologia no cotidiano | Vitor Casale', 'Leituras sobre ansiedade, autocobrança, relações e terapia. Um convite para compreender suas emoções e refletir sobre o cotidiano.', { root: '../', blog: true }));
 
 for (const article of articles) {
-  const toc = article.sections.map(section => `<a href="#${escape(section.id)}">${escape(section.title)}</a>`).join('');
+  const toc = article.sections.map(section => `<a href="#${escape(section.id)}">${escape(section.title)}</a>`).join('') + '<a href="#fontes">Fontes e referências</a>';
   const body = article.sections.map((section, index) => `<h2 id="${escape(section.id)}">${escape(section.title)}</h2>` + section.paragraphs.map(paragraph => `<p>${escape(paragraph)}</p>`).join('') + (index === 0 ? `<blockquote>${escape(article.quote)}</blockquote>` : '')).join('');
-  const sources = article.sources.map(source => `<a href="${escape(source.url)}" target="_blank" rel="noopener noreferrer">${escape(source.title)} ↗</a><br>`).join('');
+  const sources = article.sources.map(source => `<a href="${escape(source.url)}" target="_blank" rel="noopener noreferrer">${escape(source.title)} <svg class="arrow-icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg></a><br>`).join('');
   const related = articles.filter(candidate => candidate.slug !== article.slug).sort((a, b) => Number(a.category !== article.category) - Number(b.category !== article.category));
   const content = replace(template('article.html'), { CATEGORY: escape(article.category), ARTICLE_TITLE: escape(article.title), LEDE: escape(article.lede), READ_TIME: readTime(article), IMAGE: article.image, IMAGE_WIDTH: article.image_width ?? 1600, IMAGE_HEIGHT: article.image_height ?? 1067, IMAGE_POSITION: escape(article.image_position ?? '50% 42%'), IMAGE_ALT: escape(article.image_alt), TOC: toc, BODY: body, SOURCES: sources, RELATED: related.slice(0, 2).map(candidate => card(candidate, '../../')).join('') });
   documents.set(`blog/${article.slug}/index.html`, page(content, `${article.title} | Blog Vitor Casale`, article.description, { root: '../../', blog: true, ogType: 'article' }));

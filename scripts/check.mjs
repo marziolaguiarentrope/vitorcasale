@@ -14,6 +14,7 @@ function parse(file) {
   const html = readFileSync(file, 'utf8');
   const page = { ids: new Set(), references: [], errors: [], headings: 0 };
   if (/@@[A-Z_]+@@|55119XXXXXXXX/.test(html)) page.errors.push('Unresolved placeholder');
+  if (/[\u2190\u2192\u2197]\uFE0F?/u.test(html)) page.errors.push('Use SVG arrow icons to avoid mobile emoji rendering');
   for (const [, rawTag, text] of html.matchAll(/<([a-z][\w:-]*)\b([^>]*)>/gi)) {
     const tag = rawTag.toLowerCase();
     const attrs = {};
