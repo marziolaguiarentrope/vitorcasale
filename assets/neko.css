@@ -83,8 +83,9 @@ main h3{letter-spacing:-.045em}
 .nk-approach-images{position:relative;min-width:0;height:100%;overflow:hidden;border-radius:28px}
 .nk-approach-images>[data-approach-image]{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s;pointer-events:none}
 .nk-approach-images>[data-approach-image].is-active{opacity:1}
-.nk-about-portrait{display:grid;place-items:center;background:#dce9f8;padding:0}
-.nk-about-portrait>img{display:block;width:100%;max-width:none;height:100%;min-height:0;object-fit:cover;object-position:50% 42%}
+.nk-about-portrait{display:grid;place-items:center;background:#dce9f8;padding:25px}
+.nk-about-portrait>img{display:block;width:100%;max-width:600px;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;object-position:50% 35%}
+@media(max-width:760px){.nk-about-portrait>img{max-width:450px}}
 .nk-approach-copy{padding:clamp(100px,19vh,170px) 10.5vw 55px 8.7vw;min-width:0}
 .nk-approach-copy h2{font-size:64px;line-height:1;margin:0 0 70px;max-width:510px}
 .nk-tabs{display:flex;border-bottom:1px solid #c9d3d2;gap:20px;margin-bottom:32px}
