@@ -12,6 +12,6 @@
     "build": "node scripts/build.mjs",
     "illustrations": "python scripts/illustrations.py",
     "check": "node scripts/check.mjs",
-    "test": "node --test scripts/deployment.test.mjs"
+    "test": "node --test scripts/deployment.test.mjs scripts/scroll-effects.test.mjs"
   }
 }

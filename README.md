@@ -122,3 +122,13 @@ Novas fotografias ilustrativas, disponibilizadas sob a licença Pexels indicada 
 - Comparação nas redes sociais: quando a vida dos outros vira sua medida: [cottonbro studio, Pexels](https://www.pexels.com/photo/person-using-a-smartphone-5082579/), arquivo blog-comparacao-redes.webp.
 
 As setas de navegação, ações e links são símbolos SVG locais, com cor herdada do componente. Não dependem de caracteres Unicode que podem ser renderizados como emoji em celulares. npm run check verifica também essa regressão.
+
+## Retrato, duração e rolagem
+
+O retrato da aba Psicólogo foi substituído pela fotografia IMG_3425.HEIC enviada pelo responsável. As versões assets/vitor-casale-sobre.webp (1440 × 1920) e assets/vitor-casale-sobre-720.webp (720 × 960) preservam o enquadramento e usam cores sRGB, sem metadados EXIF. O srcset escolhe a resolução conforme a tela; o carregamento é adiado até a seção se aproximar da área visível.
+
+A duração de 45 minutos está centralizada em session_duration_minutes de content/site.json e aparece na aba Atendimento e nas perguntas frequentes. O cartão do consultório se identifica como Presencial em São Carlos.
+
+O efeito de abertura mantém o recuo com cantos arredondados usando um recorte sobre uma imagem de dimensões fixas. As medidas das seções ficam em cache e são atualizadas quando o layout muda. No celular e em dispositivos com ponteiro de toque, o desfoque animado foi retirado. Mudanças de altura da barra do navegador móvel não recalculam os extremos da animação. Seções fora da tela deixam de receber atualizações repetidas de estilo.
+
+Os testes em scripts/scroll-effects.test.mjs verificam a ausência de leituras de layout durante a rolagem comum, a estabilidade quando a barra do navegador muda de altura, a atualização após mudanças reais de tamanho e a preferência por movimento reduzido. São testes de funcionamento do código; a fluidez em um aparelho físico depende também do navegador e do dispositivo.

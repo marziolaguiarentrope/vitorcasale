@@ -49,7 +49,7 @@ function card(article, root, searchable = false) {
 function page(content, title, description, { root = '', home = false, blog = false, ogType = 'website' } = {}) {
   let html = replace(template('base.html'), { CONTENT: content, TITLE: escape(title), DESCRIPTION: escape(description), HEAD: '', OG_TYPE: ogType });
   html = replace(html, { CONTACT: template('contact.html'), SYMBOLS: template('icons.svg') });
-  html = replace(html, { ROOT: root, HOME: home ? '' : `${root}index.html`, WHATSAPP: escape(whatsapp), INSTAGRAM: escape(site.instagram), BLOG_CURRENT: blog ? 'aria-current="page"' : '', YEAR: new Date().getFullYear(), PAGE_CLASS: home ? 'homepage' : 'inner-page' });
+  html = replace(html, { ROOT: root, HOME: home ? '' : `${root}index.html`, WHATSAPP: escape(whatsapp), INSTAGRAM: escape(site.instagram), BLOG_CURRENT: blog ? 'aria-current="page"' : '', YEAR: new Date().getFullYear(), SESSION_MINUTES: site.session_duration_minutes, PAGE_CLASS: home ? 'homepage' : 'inner-page' });
   const unresolved = html.match(/@@[A-Z_]+@@/g);
   if (unresolved) throw new Error(`Unresolved placeholders: ${unresolved.join(', ')}`);
   return html;
