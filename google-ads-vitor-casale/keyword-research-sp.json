@@ -1,0 +1,467 @@
+{
+  "queriedAt": "2026-12-19T02:57:49.168Z",
+  "location": "São Paulo",
+  "result": {
+    "results": [
+      {
+        "text": "psicólogo são carlos",
+        "keywordMetrics": {
+          "competition": "MEDIUM",
+          "monthlySearchVolumes": [
+            {
+              "month": "DECEMBER",
+              "year": "2025",
+              "monthlySearches": "480"
+            },
+            {
+              "month": "JANUARY",
+              "year": "2026",
+              "monthlySearches": "590"
+            },
+            {
+              "month": "FEBRUARY",
+              "year": "2026",
+              "monthlySearches": "390"
+            },
+            {
+              "month": "MARCH",
+              "year": "2026",
+              "monthlySearches": "590"
+            },
+            {
+              "month": "APRIL",
+              "year": "2026",
+              "monthlySearches": "590"
+            },
+            {
+              "month": "MAY",
+              "year": "2026",
+              "monthlySearches": "480"
+            },
+            {
+              "month": "JUNE",
+              "year": "2026",
+              "monthlySearches": "480"
+            },
+            {
+              "month": "JULY",
+              "year": "2026",
+              "monthlySearches": "390"
+            },
+            {
+              "month": "AUGUST",
+              "year": "2026",
+              "monthlySearches": "390"
+            },
+            {
+              "month": "SEPTEMBER",
+              "year": "2026",
+              "monthlySearches": "480"
+            },
+            {
+              "month": "OCTOBER",
+              "year": "2026",
+              "monthlySearches": "390"
+            },
+            {
+              "month": "NOVEMBER",
+              "year": "2026",
+              "monthlySearches": "590"
+            }
+          ],
+          "avgMonthlySearches": "480",
+          "competitionIndex": "47",
+          "lowTopOfPageBidMicros": "2157779",
+          "highTopOfPageBidMicros": "9316125",
+          "averageCpcMicros": "8189071"
+        }
+      },
+      {
+        "text": "psicólogo ribeirão preto",
+        "keywordMetrics": {
+          "competition": "HIGH",
+          "monthlySearchVolumes": [
+            {
+              "month": "DECEMBER",
+              "year": "2025",
+              "monthlySearches": "1600"
+            },
+            {
+              "month": "JANUARY",
+              "year": "2026",
+              "monthlySearches": "1900"
+            },
+            {
+              "month": "FEBRUARY",
+              "year": "2026",
+              "monthlySearches": "1900"
+            },
+            {
+              "month": "MARCH",
+              "year": "2026",
+              "monthlySearches": "1900"
+            },
+            {
+              "month": "APRIL",
+              "year": "2026",
+              "monthlySearches": "1600"
+            },
+            {
+              "month": "MAY",
+              "year": "2026",
+              "monthlySearches": "1600"
+            },
+            {
+              "month": "JUNE",
+              "year": "2026",
+              "monthlySearches": "1300"
+            },
+            {
+              "month": "JULY",
+              "year": "2026",
+              "monthlySearches": "1600"
+            },
+            {
+              "month": "AUGUST",
+              "year": "2026",
+              "monthlySearches": "1900"
+            },
+            {
+              "month": "SEPTEMBER",
+              "year": "2026",
+              "monthlySearches": "1600"
+            },
+            {
+              "month": "OCTOBER",
+              "year": "2026",
+              "monthlySearches": "1300"
+            },
+            {
+              "month": "NOVEMBER",
+              "year": "2026",
+              "monthlySearches": "1300"
+            }
+          ],
+          "avgMonthlySearches": "1600",
+          "competitionIndex": "81",
+          "lowTopOfPageBidMicros": "3338860",
+          "highTopOfPageBidMicros": "9286579",
+          "averageCpcMicros": "8524199"
+        }
+      },
+      {
+        "text": "psicólogo online",
+        "keywordMetrics": {
+          "competition": "HIGH",
+          "monthlySearchVolumes": [
+            {
+              "month": "DECEMBER",
+              "year": "2025",
+              "monthlySearches": "3600"
+            },
+            {
+              "month": "JANUARY",
+              "year": "2026",
+              "monthlySearches": "5400"
+            },
+            {
+              "month": "FEBRUARY",
+              "year": "2026",
+              "monthlySearches": "4400"
+            },
+            {
+              "month": "MARCH",
+              "year": "2026",
+              "monthlySearches": "5400"
+            },
+            {
+              "month": "APRIL",
+              "year": "2026",
+              "monthlySearches": "5400"
+            },
+            {
+              "month": "MAY",
+              "year": "2026",
+              "monthlySearches": "5400"
+            },
+            {
+              "month": "JUNE",
+              "year": "2026",
+              "monthlySearches": "4400"
+            },
+            {
+              "month": "JULY",
+              "year": "2026",
+              "monthlySearches": "5400"
+            },
+            {
+              "month": "AUGUST",
+              "year": "2026",
+              "monthlySearches": "5400"
+            },
+            {
+              "month": "SEPTEMBER",
+              "year": "2026",
+              "monthlySearches": "4400"
+            },
+            {
+              "month": "OCTOBER",
+              "year": "2026",
+              "monthlySearches": "3600"
+            },
+            {
+              "month": "NOVEMBER",
+              "year": "2026",
+              "monthlySearches": "3600"
+            }
+          ],
+          "avgMonthlySearches": "4400",
+          "competitionIndex": "85",
+          "lowTopOfPageBidMicros": "5657919",
+          "highTopOfPageBidMicros": "14198712",
+          "averageCpcMicros": "16596292"
+        }
+      },
+      {
+        "text": "terapia cognitivo comportamental",
+        "keywordMetrics": {
+          "competition": "HIGH",
+          "monthlySearchVolumes": [
+            {
+              "month": "DECEMBER",
+              "year": "2025",
+              "monthlySearches": "6600"
+            },
+            {
+              "month": "JANUARY",
+              "year": "2026",
+              "monthlySearches": "9900"
+            },
+            {
+              "month": "FEBRUARY",
+              "year": "2026",
+              "monthlySearches": "9900"
+            },
+            {
+              "month": "MARCH",
+              "year": "2026",
+              "monthlySearches": "9900"
+            },
+            {
+              "month": "APRIL",
+              "year": "2026",
+              "monthlySearches": "9900"
+            },
+            {
+              "month": "MAY",
+              "year": "2026",
+              "monthlySearches": "9900"
+            },
+            {
+              "month": "JUNE",
+              "year": "2026",
+              "monthlySearches": "8100"
+            },
+            {
+              "month": "JULY",
+              "year": "2026",
+              "monthlySearches": "8100"
+            },
+            {
+              "month": "AUGUST",
+              "year": "2026",
+              "monthlySearches": "8100"
+            },
+            {
+              "month": "SEPTEMBER",
+              "year": "2026",
+              "monthlySearches": "6600"
+            },
+            {
+              "month": "OCTOBER",
+              "year": "2026",
+              "monthlySearches": "5400"
+            },
+            {
+              "month": "NOVEMBER",
+              "year": "2026",
+              "monthlySearches": "5400"
+            }
+          ],
+          "avgMonthlySearches": "8100",
+          "competitionIndex": "76",
+          "lowTopOfPageBidMicros": "2798332",
+          "highTopOfPageBidMicros": "10703219",
+          "averageCpcMicros": "10737014"
+        }
+      },
+      {
+        "text": "terapia cognitivo comportamental online",
+        "keywordMetrics": {
+          "competition": "HIGH",
+          "monthlySearchVolumes": [
+            {
+              "month": "DECEMBER",
+              "year": "2025",
+              "monthlySearches": "90"
+            },
+            {
+              "month": "JANUARY",
+              "year": "2026",
+              "monthlySearches": "110"
+            },
+            {
+              "month": "FEBRUARY",
+              "year": "2026",
+              "monthlySearches": "110"
+            },
+            {
+              "month": "MARCH",
+              "year": "2026",
+              "monthlySearches": "110"
+            },
+            {
+              "month": "APRIL",
+              "year": "2026",
+              "monthlySearches": "90"
+            },
+            {
+              "month": "MAY",
+              "year": "2026",
+              "monthlySearches": "90"
+            },
+            {
+              "month": "JUNE",
+              "year": "2026",
+              "monthlySearches": "90"
+            },
+            {
+              "month": "JULY",
+              "year": "2026",
+              "monthlySearches": "90"
+            },
+            {
+              "month": "AUGUST",
+              "year": "2026",
+              "monthlySearches": "90"
+            },
+            {
+              "month": "SEPTEMBER",
+              "year": "2026",
+              "monthlySearches": "70"
+            },
+            {
+              "month": "OCTOBER",
+              "year": "2026",
+              "monthlySearches": "50"
+            },
+            {
+              "month": "NOVEMBER",
+              "year": "2026",
+              "monthlySearches": "70"
+            }
+          ],
+          "avgMonthlySearches": "90",
+          "competitionIndex": "78",
+          "lowTopOfPageBidMicros": "6098313",
+          "highTopOfPageBidMicros": "15988893",
+          "averageCpcMicros": "17758898"
+        }
+      },
+      {
+        "text": "psicólogo tcc online",
+        "keywordMetrics": {
+          "competition": "HIGH",
+          "monthlySearchVolumes": [
+            {
+              "month": "DECEMBER",
+              "year": "2025",
+              "monthlySearches": "40"
+            },
+            {
+              "month": "JANUARY",
+              "year": "2026",
+              "monthlySearches": "110"
+            },
+            {
+              "month": "FEBRUARY",
+              "year": "2026",
+              "monthlySearches": "70"
+            },
+            {
+              "month": "MARCH",
+              "year": "2026",
+              "monthlySearches": "110"
+            },
+            {
+              "month": "APRIL",
+              "year": "2026",
+              "monthlySearches": "90"
+            },
+            {
+              "month": "MAY",
+              "year": "2026",
+              "monthlySearches": "70"
+            },
+            {
+              "month": "JUNE",
+              "year": "2026",
+              "monthlySearches": "70"
+            },
+            {
+              "month": "JULY",
+              "year": "2026",
+              "monthlySearches": "70"
+            },
+            {
+              "month": "AUGUST",
+              "year": "2026",
+              "monthlySearches": "90"
+            },
+            {
+              "month": "SEPTEMBER",
+              "year": "2026",
+              "monthlySearches": "50"
+            },
+            {
+              "month": "OCTOBER",
+              "year": "2026",
+              "monthlySearches": "50"
+            },
+            {
+              "month": "NOVEMBER",
+              "year": "2026",
+              "monthlySearches": "40"
+            }
+          ],
+          "avgMonthlySearches": "70",
+          "competitionIndex": "84",
+          "lowTopOfPageBidMicros": "6018063",
+          "highTopOfPageBidMicros": "18408568",
+          "averageCpcMicros": "12443681"
+        }
+      },
+      {
+        "text": "psicólogo presencial são carlos"
+      },
+      {
+        "text": "consulta psicólogo são carlos"
+      },
+      {
+        "text": "psicólogo particular são carlos"
+      },
+      {
+        "text": "psicólogo online ribeirão preto"
+      },
+      {
+        "text": "terapia online ribeirão preto"
+      },
+      {
+        "text": "agendar psicólogo online"
+      },
+      {
+        "text": "consulta psicólogo online"
+      }
+    ]
+  }
+}

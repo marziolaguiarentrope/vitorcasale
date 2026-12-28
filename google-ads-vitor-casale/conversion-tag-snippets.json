@@ -1,0 +1,26 @@
+[
+  {
+    "type": "WEBPAGE_ONCLICK",
+    "pageFormat": "HTML",
+    "globalSiteTag": "<!-- Google tag (gtag.js) -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=GTM-NZZ6QJLJ\"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'GTM-NZZ6QJLJ');\n</script>\n",
+    "eventSnippet": "<!-- Event snippet for Vitor Casale | Clique no WhatsApp conversion page\nIn your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->\n<script>\nfunction gtag_report_conversion(url) {\n  var callback = function () {\n    if (typeof(url) != 'undefined') {\n      window.location = url;\n    }\n  };\n  gtag('event', 'conversion', {\n      'send_to': 'AW-18568278528/ETllCPnB088dEIDkhZZF',\n      'event_callback': callback\n  });\n  return false;\n}\n</script>\n"
+  },
+  {
+    "type": "WEBPAGE_ONCLICK",
+    "pageFormat": "AMP",
+    "globalSiteTag": "<!-- Google tag (gtag.js) -->\n<amp-analytics type=\"gtag\" data-credentials=\"include\">\n<script type=\"application/json\">\n{\n  \"vars\": {\n    \"gtag_id\": \"GTM-NZZ6QJLJ\",\n    \"config\": {\n      \"GTM-NZZ6QJLJ\": {\n        \"groups\": \"default\"\n      }\n    }\n  },\n  \"triggers\": {\n  }\n}\n</script>\n</amp-analytics>\n",
+    "eventSnippet": "\"C_UYjLPbWb2GE\": {\n  \"on\": \"click\",\n  \"selector\": \"CSS_SELECTOR\",\n  \"vars\": {\n    \"event_name\": \"conversion\",\n    \"send_to\": [\"AW-18568278528/ETllCPnB088dEIDkhZZF\"]\n  }\n}\n"
+  },
+  {
+    "type": "WEBPAGE",
+    "pageFormat": "HTML",
+    "globalSiteTag": "<!-- Google tag (gtag.js) -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=GTM-NZZ6QJLJ\"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'GTM-NZZ6QJLJ');\n</script>\n",
+    "eventSnippet": "<!-- Event snippet for Vitor Casale | Clique no WhatsApp conversion page -->\n<script>\n  gtag('event', 'conversion', {'send_to': 'AW-18568278528/ETllCPnB088dEIDkhZZF'});\n</script>\n"
+  },
+  {
+    "type": "WEBPAGE",
+    "pageFormat": "AMP",
+    "globalSiteTag": "<!-- Google tag (gtag.js) -->\n<amp-analytics type=\"gtag\" data-credentials=\"include\">\n<script type=\"application/json\">\n{\n  \"vars\": {\n    \"gtag_id\": \"GTM-NZZ6QJLJ\",\n    \"config\": {\n      \"GTM-NZZ6QJLJ\": {\n        \"groups\": \"default\"\n      }\n    }\n  },\n  \"triggers\": {\n  }\n}\n</script>\n</amp-analytics>\n",
+    "eventSnippet": "\"C_UYjLPbWb2GE\": {\n  \"on\": \"visible\",\n  \"vars\": {\n    \"event_name\": \"conversion\",\n    \"send_to\": [\"AW-18568278528/ETllCPnB088dEIDkhZZF\"]\n  }\n}\n"
+  }
+]

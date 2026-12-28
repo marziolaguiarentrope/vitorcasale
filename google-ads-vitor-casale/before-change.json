@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-19T02:31:29.204Z",
+  "account": {
+    "resourceName": "customers/8525846956",
+    "id": "8525846956",
+    "descriptiveName": "Conforma"
+  },
+  "legacyCampaign": {
+    "resourceName": "customers/8525846956/campaigns/24448534539",
+    "status": "PAUSED",
+    "id": "24448534539"
+  },
+  "payloadSha256": "1b7a16a5f53fe3bc21598cda976b7f0079f890c45174ee647c5894790bfe90e6",
+  "approvedBudgetBrlPerDay": 30,
+  "approvedLocation": "Ribeirão Preto",
+  "requestedStatus": "PAUSED"
+}

@@ -1,0 +1,2091 @@
+[
+  {
+    "customerOperation": {
+      "update": {
+        "resourceName": "customers/8525846956",
+        "descriptiveName": "Vitor Casale | Psicologia"
+      },
+      "updateMask": "descriptiveName"
+    }
+  },
+  {
+    "customerAssetOperation": {
+      "remove": "customers/8525846956/customerAssets/439296633624~BUSINESS_LOGO"
+    }
+  },
+  {
+    "campaignBudgetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/campaignBudgets/-1",
+        "name": "Vitor Casale | Pesquisa | R$ 30 dia",
+        "amountMicros": "30000000",
+        "deliveryMethod": "STANDARD",
+        "explicitlyShared": false
+      }
+    }
+  },
+  {
+    "conversionActionOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/conversionActions/-10",
+        "name": "Vitor Casale | Clique no WhatsApp",
+        "category": "CONTACT",
+        "type": "WEBPAGE",
+        "countingType": "ONE_PER_CLICK",
+        "primaryForGoal": true,
+        "status": "ENABLED",
+        "clickThroughLookbackWindowDays": 30,
+        "valueSettings": {
+          "defaultValue": 0,
+          "defaultCurrencyCode": "BRL",
+          "alwaysUseDefaultValue": true
+        }
+      }
+    }
+  },
+  {
+    "campaignOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/campaigns/-2",
+        "name": "Vitor Casale | Pesquisa | Ribeirão Preto | Online",
+        "status": "PAUSED",
+        "advertisingChannelType": "SEARCH",
+        "campaignBudget": "customers/8525846956/campaignBudgets/-1",
+        "containsEuPoliticalAdvertising": "DOES_NOT_CONTAIN_EU_POLITICAL_ADVERTISING",
+        "targetSpend": {
+          "cpcBidCeilingMicros": "8000000"
+        },
+        "networkSettings": {
+          "targetGoogleSearch": true,
+          "targetSearchNetwork": false,
+          "targetContentNetwork": false
+        },
+        "geoTargetTypeSetting": {
+          "positiveGeoTargetType": "PRESENCE",
+          "negativeGeoTargetType": "PRESENCE"
+        },
+        "finalUrlSuffix": "utm_source=google&utm_medium=cpc&utm_campaign=vitor_casale_search&utm_id={campaignid}&utm_content={adgroupid}-{creative}"
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "location": {
+          "geoTargetConstant": "geoTargetConstants/1001763"
+        },
+        "negative": false
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "language": {
+          "languageConstant": "languageConstants/1014"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "grátis",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "gratis",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "gratuito",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "gratuita",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "gratuitos",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "gratuitas",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "sus",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "caps",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "curso",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "cursos",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "faculdade",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "faculdades",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "graduação",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "graduacao",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "vaga",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "vagas",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "emprego",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "empregos",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "estágio",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "estagio",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "salário",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "salario",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "concurso",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "concursos",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "apostila",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "pdf",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "monografia",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "psiquiatra",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "psiquiatria",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "neurologista",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "remédio",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "remedio",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "medicamento",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "medicamentos",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "receita",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "presencial",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "chatgpt",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "suicídio",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "suicidio",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "suicida",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "cvv",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "188",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "emergência",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "emergencia",
+          "matchType": "BROAD"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "pós graduação",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "pos graduacao",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "artigo científico",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "artigo cientifico",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "trabalho de conclusão",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "trabalho de conclusao",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "modelo de tcc",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "tcc pronto",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "teste online",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "teste de personalidade",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "teste de tdah",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "teste de ansiedade",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "pronto socorro",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "campaignCriterionOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "negative": true,
+        "keyword": {
+          "text": "tcc",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/adGroups/-3",
+        "campaign": "customers/8525846956/campaigns/-2",
+        "name": "01 | Psicólogo Ribeirão Preto | Online",
+        "type": "SEARCH_STANDARD",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo ribeirão preto",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo ribeirão preto",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo ribeirão preto sp",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo ribeirão preto sp",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicoterapia ribeirão preto",
+          "matchType": "EXACT"
+        }
+      },
+      "exemptPolicyViolationKeys": [
+        {
+          "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+          "violatingText": "psicoterapia ribeirão preto"
+        }
+      ]
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicoterapia ribeirão preto",
+          "matchType": "PHRASE"
+        }
+      },
+      "exemptPolicyViolationKeys": [
+        {
+          "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+          "violatingText": "psicoterapia ribeirão preto"
+        }
+      ]
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "terapia ribeirão preto",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "terapia ribeirão preto",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo particular ribeirão preto",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo particular ribeirão preto",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "consulta psicólogo ribeirão preto",
+          "matchType": "EXACT"
+        }
+      },
+      "exemptPolicyViolationKeys": [
+        {
+          "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+          "violatingText": "consulta psicólogo ribeirão preto"
+        }
+      ]
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "consulta psicólogo ribeirão preto",
+          "matchType": "PHRASE"
+        }
+      },
+      "exemptPolicyViolationKeys": [
+        {
+          "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+          "violatingText": "consulta psicólogo ribeirão preto"
+        }
+      ]
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "vitor casale",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo vitor casale",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "negative": true,
+        "keyword": {
+          "text": "online",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "negative": true,
+        "keyword": {
+          "text": "on-line",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "negative": true,
+        "keyword": {
+          "text": "on line",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "negative": true,
+        "keyword": {
+          "text": "videochamada",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "negative": true,
+        "keyword": {
+          "text": "tcc",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "negative": true,
+        "keyword": {
+          "text": "cognitivo",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "negative": true,
+        "keyword": {
+          "text": "cognitiva",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupAdOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-3",
+        "status": "ENABLED",
+        "ad": {
+          "finalUrls": [
+            "https://psivitorcasale.com.br/"
+          ],
+          "responsiveSearchAd": {
+            "path1": "psicologo",
+            "path2": "ribeirao-online",
+            "headlines": [
+              {
+                "text": "Psicólogo Online em Ribeirão",
+                "pinnedField": "HEADLINE_1"
+              },
+              {
+                "text": "Vitor Casale | Psicólogo"
+              },
+              {
+                "text": "Psicoterapia Individual"
+              },
+              {
+                "text": "Terapia Online com Sigilo"
+              },
+              {
+                "text": "Terapia Cognitiva com TCC"
+              },
+              {
+                "text": "Atendimento por Videochamada"
+              },
+              {
+                "text": "Agende Sua Primeira Sessão"
+              },
+              {
+                "text": "Converse com um Psicólogo"
+              },
+              {
+                "text": "Cuidado com a Saúde Mental"
+              },
+              {
+                "text": "Conheça a Abordagem TCC"
+              },
+              {
+                "text": "Sessões Online em Ribeirão"
+              },
+              {
+                "text": "Horários por Agendamento"
+              },
+              {
+                "text": "CRP 06/218150"
+              },
+              {
+                "text": "Informações pelo WhatsApp"
+              },
+              {
+                "text": "Conheça o Atendimento Online"
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "Vitor Casale, psicólogo. CRP 06/218150. Psicoterapia individual por videochamada.",
+                "pinnedField": "DESCRIPTION_1"
+              },
+              {
+                "text": "Psicoterapia online para Ribeirão Preto. Consulte horários e agende pelo WhatsApp."
+              },
+              {
+                "text": "Atendimento individual com Terapia Cognitivo-Comportamental. Conheça como funciona."
+              },
+              {
+                "text": "Um espaço para conversar sobre sua vida, suas emoções e o que trouxe você à terapia."
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "adGroupOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/adGroups/-4",
+        "campaign": "customers/8525846956/campaigns/-2",
+        "name": "02 | Psicólogo Online",
+        "type": "SEARCH_STANDARD",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo online",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo online",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "terapia online",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "terapia online",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicoterapia online",
+          "matchType": "EXACT"
+        }
+      },
+      "exemptPolicyViolationKeys": [
+        {
+          "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+          "violatingText": "psicoterapia online"
+        }
+      ]
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicoterapia online",
+          "matchType": "PHRASE"
+        }
+      },
+      "exemptPolicyViolationKeys": [
+        {
+          "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+          "violatingText": "psicoterapia online"
+        }
+      ]
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "consulta psicólogo online",
+          "matchType": "EXACT"
+        }
+      },
+      "exemptPolicyViolationKeys": [
+        {
+          "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+          "violatingText": "consulta psicólogo online"
+        }
+      ]
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "consulta psicólogo online",
+          "matchType": "PHRASE"
+        }
+      },
+      "exemptPolicyViolationKeys": [
+        {
+          "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+          "violatingText": "consulta psicólogo online"
+        }
+      ]
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo online ribeirão preto",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo online ribeirão preto",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicoterapia por videochamada",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicoterapia por videochamada",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "negative": true,
+        "keyword": {
+          "text": "tcc",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "negative": true,
+        "keyword": {
+          "text": "cognitivo",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "negative": true,
+        "keyword": {
+          "text": "cognitiva",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupAdOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-4",
+        "status": "ENABLED",
+        "ad": {
+          "finalUrls": [
+            "https://psivitorcasale.com.br/#atendimento"
+          ],
+          "responsiveSearchAd": {
+            "path1": "psicologo",
+            "path2": "online",
+            "headlines": [
+              {
+                "text": "Psicólogo Online",
+                "pinnedField": "HEADLINE_1"
+              },
+              {
+                "text": "Vitor Casale | Psicólogo"
+              },
+              {
+                "text": "Terapia por Videochamada"
+              },
+              {
+                "text": "Psicoterapia Individual"
+              },
+              {
+                "text": "Faça Terapia de Onde Estiver"
+              },
+              {
+                "text": "Sessões Online com Sigilo"
+              },
+              {
+                "text": "Converse Sobre o Que Sente"
+              },
+              {
+                "text": "Terapia Cognitiva com TCC"
+              },
+              {
+                "text": "Consulte os Horários"
+              },
+              {
+                "text": "Agende Pelo WhatsApp"
+              },
+              {
+                "text": "Como Funciona a Terapia?"
+              },
+              {
+                "text": "Conheça o Psicólogo"
+              },
+              {
+                "text": "Acompanhamento Individual"
+              },
+              {
+                "text": "CRP 06/218150"
+              },
+              {
+                "text": "Online para Ribeirão Preto"
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "Vitor Casale, psicólogo. CRP 06/218150. Psicoterapia individual por videochamada.",
+                "pinnedField": "DESCRIPTION_1"
+              },
+              {
+                "text": "Faça suas sessões por videochamada, em um local reservado e com conexão estável."
+              },
+              {
+                "text": "Converse sobre atendimento, horários e valores diretamente com o psicólogo."
+              },
+              {
+                "text": "Psicoterapia individual com abordagem TCC. Conheça o atendimento e agende sua sessão."
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "adGroupOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/adGroups/-5",
+        "campaign": "customers/8525846956/campaigns/-2",
+        "name": "03 | Terapia Cognitivo-Comportamental | TCC",
+        "type": "SEARCH_STANDARD",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-5",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo tcc",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-5",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo tcc",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-5",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo tcc ribeirão preto",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-5",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicólogo tcc ribeirão preto",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-5",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "terapia cognitivo comportamental",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-5",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "terapia cognitivo comportamental",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-5",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "terapia cognitivo comportamental online",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-5",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "terapia cognitivo comportamental online",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-5",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "terapia cognitivo comportamental ribeirão preto",
+          "matchType": "EXACT"
+        }
+      },
+      "exemptPolicyViolationKeys": [
+        {
+          "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+          "violatingText": "terapia cognitivo comportamental ribeirão preto"
+        }
+      ]
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-5",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "terapia cognitivo comportamental ribeirão preto",
+          "matchType": "PHRASE"
+        }
+      },
+      "exemptPolicyViolationKeys": [
+        {
+          "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+          "violatingText": "terapia cognitivo comportamental ribeirão preto"
+        }
+      ]
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-5",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicoterapia cognitivo comportamental",
+          "matchType": "EXACT"
+        }
+      }
+    }
+  },
+  {
+    "adGroupCriterionOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-5",
+        "status": "ENABLED",
+        "keyword": {
+          "text": "psicoterapia cognitivo comportamental",
+          "matchType": "PHRASE"
+        }
+      }
+    }
+  },
+  {
+    "adGroupAdOperation": {
+      "create": {
+        "adGroup": "customers/8525846956/adGroups/-5",
+        "status": "ENABLED",
+        "ad": {
+          "finalUrls": [
+            "https://psivitorcasale.com.br/#sobre"
+          ],
+          "responsiveSearchAd": {
+            "path1": "terapia-tcc",
+            "path2": "online",
+            "headlines": [
+              {
+                "text": "Terapia Cognitiva Online",
+                "pinnedField": "HEADLINE_1"
+              },
+              {
+                "text": "Psicólogo com Abordagem TCC"
+              },
+              {
+                "text": "Vitor Casale | Psicólogo"
+              },
+              {
+                "text": "Psicoterapia Individual"
+              },
+              {
+                "text": "Terapia Cognitiva com TCC"
+              },
+              {
+                "text": "Conheça Como Funciona a TCC"
+              },
+              {
+                "text": "Pensamentos e Emoções"
+              },
+              {
+                "text": "Sessões por Videochamada"
+              },
+              {
+                "text": "Um Trabalho Construído Junto"
+              },
+              {
+                "text": "Conheça o Processo de Terapia"
+              },
+              {
+                "text": "Agende Sua Sessão Online"
+              },
+              {
+                "text": "Atendimento com Agendamento"
+              },
+              {
+                "text": "CRP 06/218150"
+              },
+              {
+                "text": "Consulte Horários no WhatsApp"
+              },
+              {
+                "text": "Psicoterapia Online com TCC"
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "Vitor Casale, psicólogo. CRP 06/218150. Psicoterapia individual por videochamada.",
+                "pinnedField": "DESCRIPTION_1"
+              },
+              {
+                "text": "Conheça a Terapia Cognitivo-Comportamental e veja como funciona o acompanhamento."
+              },
+              {
+                "text": "Sessões individuais online para conversar sobre pensamentos, emoções e comportamentos."
+              },
+              {
+                "text": "Atendimento online para Ribeirão Preto. Tire suas dúvidas e consulte os horários."
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-100",
+        "name": "Vitor Casale | Como Funciona a Terapia",
+        "finalUrls": [
+          "https://psivitorcasale.com.br/#como-funciona"
+        ],
+        "sitelinkAsset": {
+          "linkText": "Como Funciona a Terapia",
+          "description1": "Entenda o processo terapêutico",
+          "description2": "Veja como são os encontros"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-100",
+        "fieldType": "SITELINK",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-101",
+        "name": "Vitor Casale | Sobre Vitor Casale",
+        "finalUrls": [
+          "https://psivitorcasale.com.br/#sobre"
+        ],
+        "sitelinkAsset": {
+          "linkText": "Sobre Vitor Casale",
+          "description1": "Conheça o trabalho do psicólogo",
+          "description2": "Abordagem TCC e registro no CRP"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-101",
+        "fieldType": "SITELINK",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-102",
+        "name": "Vitor Casale | Dúvidas Frequentes",
+        "finalUrls": [
+          "https://psivitorcasale.com.br/duvidas.html"
+        ],
+        "sitelinkAsset": {
+          "linkText": "Dúvidas Frequentes",
+          "description1": "Informações antes de começar",
+          "description2": "Sessões, atendimento e sigilo"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-102",
+        "fieldType": "SITELINK",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-103",
+        "name": "Vitor Casale | Sua Primeira Sessão",
+        "finalUrls": [
+          "https://psivitorcasale.com.br/blog/primeira-sessao-de-terapia/index.html"
+        ],
+        "sitelinkAsset": {
+          "linkText": "Sua Primeira Sessão",
+          "description1": "O que esperar do primeiro encontro",
+          "description2": "Veja o que você pode perguntar"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-103",
+        "fieldType": "SITELINK",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-104",
+        "name": "Vitor Casale | Entenda a Abordagem TCC",
+        "finalUrls": [
+          "https://psivitorcasale.com.br/blog/o-que-e-tcc/index.html"
+        ],
+        "sitelinkAsset": {
+          "linkText": "Entenda a Abordagem TCC",
+          "description1": "Terapia Cognitivo-Comportamental",
+          "description2": "Conheça a proposta de trabalho"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-104",
+        "fieldType": "SITELINK",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-105",
+        "name": "Vitor Casale | Agendar Pelo WhatsApp",
+        "finalUrls": [
+          "https://psivitorcasale.com.br/#contato"
+        ],
+        "sitelinkAsset": {
+          "linkText": "Agendar Pelo WhatsApp",
+          "description1": "Fale diretamente com o psicólogo",
+          "description2": "Consulte horários para sua sessão"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-105",
+        "fieldType": "SITELINK",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-106",
+        "name": "Vitor Casale | Atendimento Online",
+        "calloutAsset": {
+          "calloutText": "Atendimento Online"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-106",
+        "fieldType": "CALLOUT",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-107",
+        "name": "Vitor Casale | Sessões Individuais",
+        "calloutAsset": {
+          "calloutText": "Sessões Individuais"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-107",
+        "fieldType": "CALLOUT",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-108",
+        "name": "Vitor Casale | Terapia com TCC",
+        "calloutAsset": {
+          "calloutText": "Terapia com TCC"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-108",
+        "fieldType": "CALLOUT",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-109",
+        "name": "Vitor Casale | Por Videochamada",
+        "calloutAsset": {
+          "calloutText": "Por Videochamada"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-109",
+        "fieldType": "CALLOUT",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-110",
+        "name": "Vitor Casale | Sigilo Profissional",
+        "calloutAsset": {
+          "calloutText": "Sigilo Profissional"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-110",
+        "fieldType": "CALLOUT",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-111",
+        "name": "Vitor Casale | Horários por Agendamento",
+        "calloutAsset": {
+          "calloutText": "Horários por Agendamento"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-111",
+        "fieldType": "CALLOUT",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-112",
+        "name": "Vitor Casale | CRP 06/218150",
+        "calloutAsset": {
+          "calloutText": "CRP 06/218150"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-112",
+        "fieldType": "CALLOUT",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-113",
+        "name": "Vitor Casale | Contato pelo WhatsApp",
+        "calloutAsset": {
+          "calloutText": "Contato pelo WhatsApp"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-113",
+        "fieldType": "CALLOUT",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-114",
+        "name": "Vitor Casale | Serviços",
+        "structuredSnippetAsset": {
+          "header": "Serviços",
+          "values": [
+            "Psicoterapia individual",
+            "Atendimento online",
+            "Terapia com TCC"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-114",
+        "fieldType": "STRUCTURED_SNIPPET",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-115",
+        "name": "Vitor Casale | Telefone",
+        "callAsset": {
+          "countryCode": "BR",
+          "phoneNumber": "16997255969",
+          "callConversionReportingState": "DISABLED"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-115",
+        "fieldType": "CALL",
+        "status": "ENABLED"
+      }
+    }
+  },
+  {
+    "assetOperation": {
+      "create": {
+        "resourceName": "customers/8525846956/assets/-116",
+        "name": "Vitor Casale | Nome Comercial",
+        "textAsset": {
+          "text": "Vitor Casale"
+        }
+      }
+    }
+  },
+  {
+    "campaignAssetOperation": {
+      "create": {
+        "campaign": "customers/8525846956/campaigns/-2",
+        "asset": "customers/8525846956/assets/-116",
+        "fieldType": "BUSINESS_NAME",
+        "status": "ENABLED"
+      }
+    }
+  }
+]

@@ -1,0 +1,334 @@
+{
+  "customerId": "8525846956",
+  "managerId": "8057581307",
+  "accountName": "Vitor Casale | Psicologia",
+  "campaignName": "Vitor Casale | Pesquisa | Ribeirão Preto | Online",
+  "budgetBrlPerDay": 30,
+  "campaignStatus": "PAUSED",
+  "location": {
+    "name": "Ribeirão Preto, São Paulo",
+    "resourceName": "geoTargetConstants/1001763",
+    "presenceOnly": true
+  },
+  "website": "https://psivitorcasale.com.br",
+  "websiteStatus": "HTTPS certificate hostname mismatch observed; fix before enabling campaign",
+  "bidding": {
+    "strategy": "MAXIMIZE_CLICKS",
+    "maxCpcBrl": 8
+  },
+  "trackingSuffix": "utm_source=google&utm_medium=cpc&utm_campaign=vitor_casale_search&utm_id={campaignid}&utm_content={adgroupid}-{creative}",
+  "professionalIdentification": "Vitor Casale, psicólogo. CRP 06/218150. Psicoterapia individual por videochamada.",
+  "adGroups": [
+    {
+      "name": "01 | Psicólogo Ribeirão Preto | Online",
+      "finalUrl": "https://psivitorcasale.com.br/",
+      "path1": "psicologo",
+      "path2": "ribeirao-online",
+      "keywords": [
+        "psicólogo ribeirão preto",
+        "psicólogo ribeirão preto sp",
+        "psicoterapia ribeirão preto",
+        "terapia ribeirão preto",
+        "psicólogo particular ribeirão preto",
+        "consulta psicólogo ribeirão preto"
+      ],
+      "brandExact": [
+        "vitor casale",
+        "psicólogo vitor casale"
+      ],
+      "negativePhrases": [
+        "online",
+        "on-line",
+        "on line",
+        "videochamada",
+        "tcc",
+        "cognitivo",
+        "cognitiva"
+      ],
+      "headlines": [
+        "Psicólogo Online em Ribeirão",
+        "Vitor Casale | Psicólogo",
+        "Psicoterapia Individual",
+        "Terapia Online com Sigilo",
+        "Terapia Cognitiva com TCC",
+        "Atendimento por Videochamada",
+        "Agende Sua Primeira Sessão",
+        "Converse com um Psicólogo",
+        "Cuidado com a Saúde Mental",
+        "Conheça a Abordagem TCC",
+        "Sessões Online em Ribeirão",
+        "Horários por Agendamento",
+        "CRP 06/218150",
+        "Informações pelo WhatsApp",
+        "Conheça o Atendimento Online"
+      ],
+      "descriptions": [
+        "Vitor Casale, psicólogo. CRP 06/218150. Psicoterapia individual por videochamada.",
+        "Psicoterapia online para Ribeirão Preto. Consulte horários e agende pelo WhatsApp.",
+        "Atendimento individual com Terapia Cognitivo-Comportamental. Conheça como funciona.",
+        "Um espaço para conversar sobre sua vida, suas emoções e o que trouxe você à terapia."
+      ]
+    },
+    {
+      "name": "02 | Psicólogo Online",
+      "finalUrl": "https://psivitorcasale.com.br/#atendimento",
+      "path1": "psicologo",
+      "path2": "online",
+      "keywords": [
+        "psicólogo online",
+        "terapia online",
+        "psicoterapia online",
+        "consulta psicólogo online",
+        "psicólogo online ribeirão preto",
+        "psicoterapia por videochamada"
+      ],
+      "brandExact": [],
+      "negativePhrases": [
+        "tcc",
+        "cognitivo",
+        "cognitiva"
+      ],
+      "headlines": [
+        "Psicólogo Online",
+        "Vitor Casale | Psicólogo",
+        "Terapia por Videochamada",
+        "Psicoterapia Individual",
+        "Faça Terapia de Onde Estiver",
+        "Sessões Online com Sigilo",
+        "Converse Sobre o Que Sente",
+        "Terapia Cognitiva com TCC",
+        "Consulte os Horários",
+        "Agende Pelo WhatsApp",
+        "Como Funciona a Terapia?",
+        "Conheça o Psicólogo",
+        "Acompanhamento Individual",
+        "CRP 06/218150",
+        "Online para Ribeirão Preto"
+      ],
+      "descriptions": [
+        "Vitor Casale, psicólogo. CRP 06/218150. Psicoterapia individual por videochamada.",
+        "Faça suas sessões por videochamada, em um local reservado e com conexão estável.",
+        "Converse sobre atendimento, horários e valores diretamente com o psicólogo.",
+        "Psicoterapia individual com abordagem TCC. Conheça o atendimento e agende sua sessão."
+      ]
+    },
+    {
+      "name": "03 | Terapia Cognitivo-Comportamental | TCC",
+      "finalUrl": "https://psivitorcasale.com.br/#sobre",
+      "path1": "terapia-tcc",
+      "path2": "online",
+      "keywords": [
+        "psicólogo tcc",
+        "psicólogo tcc ribeirão preto",
+        "terapia cognitivo comportamental",
+        "terapia cognitivo comportamental online",
+        "terapia cognitivo comportamental ribeirão preto",
+        "psicoterapia cognitivo comportamental"
+      ],
+      "brandExact": [],
+      "negativePhrases": [],
+      "headlines": [
+        "Terapia Cognitiva Online",
+        "Psicólogo com Abordagem TCC",
+        "Vitor Casale | Psicólogo",
+        "Psicoterapia Individual",
+        "Terapia Cognitiva com TCC",
+        "Conheça Como Funciona a TCC",
+        "Pensamentos e Emoções",
+        "Sessões por Videochamada",
+        "Um Trabalho Construído Junto",
+        "Conheça o Processo de Terapia",
+        "Agende Sua Sessão Online",
+        "Atendimento com Agendamento",
+        "CRP 06/218150",
+        "Consulte Horários no WhatsApp",
+        "Psicoterapia Online com TCC"
+      ],
+      "descriptions": [
+        "Vitor Casale, psicólogo. CRP 06/218150. Psicoterapia individual por videochamada.",
+        "Conheça a Terapia Cognitivo-Comportamental e veja como funciona o acompanhamento.",
+        "Sessões individuais online para conversar sobre pensamentos, emoções e comportamentos.",
+        "Atendimento online para Ribeirão Preto. Tire suas dúvidas e consulte os horários."
+      ]
+    }
+  ],
+  "campaignNegativeBroad": [
+    "grátis",
+    "gratis",
+    "gratuito",
+    "gratuita",
+    "gratuitos",
+    "gratuitas",
+    "sus",
+    "caps",
+    "curso",
+    "cursos",
+    "faculdade",
+    "faculdades",
+    "graduação",
+    "graduacao",
+    "vaga",
+    "vagas",
+    "emprego",
+    "empregos",
+    "estágio",
+    "estagio",
+    "salário",
+    "salario",
+    "concurso",
+    "concursos",
+    "apostila",
+    "pdf",
+    "monografia",
+    "psiquiatra",
+    "psiquiatria",
+    "neurologista",
+    "remédio",
+    "remedio",
+    "medicamento",
+    "medicamentos",
+    "receita",
+    "presencial",
+    "chatgpt",
+    "suicídio",
+    "suicidio",
+    "suicida",
+    "cvv",
+    "188",
+    "emergência",
+    "emergencia"
+  ],
+  "campaignNegativePhrase": [
+    "pós graduação",
+    "pos graduacao",
+    "artigo científico",
+    "artigo cientifico",
+    "trabalho de conclusão",
+    "trabalho de conclusao",
+    "modelo de tcc",
+    "tcc pronto",
+    "teste online",
+    "teste de personalidade",
+    "teste de tdah",
+    "teste de ansiedade",
+    "pronto socorro"
+  ],
+  "campaignNegativeExact": [
+    "tcc"
+  ],
+  "sitelinks": [
+    {
+      "text": "Como Funciona a Terapia",
+      "description1": "Entenda o processo terapêutico",
+      "description2": "Veja como são os encontros",
+      "url": "https://psivitorcasale.com.br/#como-funciona"
+    },
+    {
+      "text": "Sobre Vitor Casale",
+      "description1": "Conheça o trabalho do psicólogo",
+      "description2": "Abordagem TCC e registro no CRP",
+      "url": "https://psivitorcasale.com.br/#sobre"
+    },
+    {
+      "text": "Dúvidas Frequentes",
+      "description1": "Informações antes de começar",
+      "description2": "Sessões, atendimento e sigilo",
+      "url": "https://psivitorcasale.com.br/duvidas.html"
+    },
+    {
+      "text": "Sua Primeira Sessão",
+      "description1": "O que esperar do primeiro encontro",
+      "description2": "Veja o que você pode perguntar",
+      "url": "https://psivitorcasale.com.br/blog/primeira-sessao-de-terapia/index.html"
+    },
+    {
+      "text": "Entenda a Abordagem TCC",
+      "description1": "Terapia Cognitivo-Comportamental",
+      "description2": "Conheça a proposta de trabalho",
+      "url": "https://psivitorcasale.com.br/blog/o-que-e-tcc/index.html"
+    },
+    {
+      "text": "Agendar Pelo WhatsApp",
+      "description1": "Fale diretamente com o psicólogo",
+      "description2": "Consulte horários para sua sessão",
+      "url": "https://psivitorcasale.com.br/#contato"
+    }
+  ],
+  "callouts": [
+    "Atendimento Online",
+    "Sessões Individuais",
+    "Terapia com TCC",
+    "Por Videochamada",
+    "Sigilo Profissional",
+    "Horários por Agendamento",
+    "CRP 06/218150",
+    "Contato pelo WhatsApp"
+  ],
+  "structuredSnippet": {
+    "header": "Serviços",
+    "values": [
+      "Psicoterapia individual",
+      "Atendimento online",
+      "Terapia com TCC"
+    ]
+  },
+  "phone": {
+    "countryCode": "BR",
+    "phoneNumber": "16997255969"
+  },
+  "conversion": {
+    "name": "Vitor Casale | Clique no WhatsApp",
+    "category": "CONTACT",
+    "type": "WEBPAGE",
+    "countingType": "ONE_PER_CLICK",
+    "primaryForGoal": true
+  },
+  "legacy": {
+    "campaignId": "24448534539",
+    "campaignStatus": "PAUSED",
+    "logoAssociation": "customers/8525846956/customerAssets/439296633624~BUSINESS_LOGO",
+    "formConversionId": "7897916562"
+  },
+  "keywordPolicyReviews": [
+    {
+      "keyword": "psicoterapia ribeirão preto",
+      "key": {
+        "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+        "violatingText": "psicoterapia ribeirão preto"
+      },
+      "note": "Official Google policy review workflow; no approval or eligibility assumed"
+    },
+    {
+      "keyword": "consulta psicólogo ribeirão preto",
+      "key": {
+        "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+        "violatingText": "consulta psicólogo ribeirão preto"
+      },
+      "note": "Official Google policy review workflow; no approval or eligibility assumed"
+    },
+    {
+      "keyword": "psicoterapia online",
+      "key": {
+        "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+        "violatingText": "psicoterapia online"
+      },
+      "note": "Official Google policy review workflow; no approval or eligibility assumed"
+    },
+    {
+      "keyword": "consulta psicólogo online",
+      "key": {
+        "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+        "violatingText": "consulta psicólogo online"
+      },
+      "note": "Official Google policy review workflow; no approval or eligibility assumed"
+    },
+    {
+      "keyword": "terapia cognitivo comportamental ribeirão preto",
+      "key": {
+        "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+        "violatingText": "terapia cognitivo comportamental ribeirão preto"
+      },
+      "note": "Official Google policy review workflow; no approval or eligibility assumed"
+    }
+  ]
+}

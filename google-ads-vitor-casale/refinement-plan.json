@@ -1,0 +1,337 @@
+{
+  "customerId": "8525846956",
+  "campaignId": "24648391196",
+  "campaignName": "Vitor Casale | Pesquisa | São Paulo | Psicoterapia",
+  "budgetBrlPerDay": 30,
+  "status": "PAUSED",
+  "geoTarget": "geoTargetConstants/20106",
+  "geoName": "Estado de São Paulo",
+  "geoPresenceOnly": true,
+  "website": "https://psivitorcasale.com.br",
+  "additionalNegativeBroad": [
+    "livro",
+    "livros",
+    "resumo",
+    "resumos",
+    "ebook",
+    "significado",
+    "definição",
+    "definicao"
+  ],
+  "additionalNegativePhrase": [
+    "o que é",
+    "o que e",
+    "como ser psicólogo",
+    "como ser psicologo"
+  ],
+  "removeCampaignNegatives": [
+    "presencial"
+  ],
+  "sitelinks": [
+    {
+      "text": "Como São as Sessões",
+      "description1": "Informações para iniciar a terapia",
+      "description2": "Conheça o atendimento individual",
+      "url": "https://psivitorcasale.com.br/#como-funciona"
+    },
+    {
+      "text": "Conheça o Psicólogo",
+      "description1": "Vitor Casale, CRP 06/218150",
+      "description2": "Conheça sua abordagem de trabalho",
+      "url": "https://psivitorcasale.com.br/#sobre"
+    },
+    {
+      "text": "Dúvidas Antes de Agendar",
+      "description1": "Tire dúvidas sobre o atendimento",
+      "description2": "Sessões, modalidades e sigilo",
+      "url": "https://psivitorcasale.com.br/duvidas.html"
+    },
+    {
+      "text": "Sua Primeira Sessão",
+      "description1": "Saiba como iniciar o atendimento",
+      "description2": "Orientações para a primeira sessão",
+      "url": "https://psivitorcasale.com.br/blog/primeira-sessao-de-terapia/index.html"
+    },
+    {
+      "text": "Psicoterapia com TCC",
+      "description1": "Conheça a abordagem do psicólogo",
+      "description2": "Atendimento individual agendado",
+      "url": "https://psivitorcasale.com.br/blog/o-que-e-tcc/index.html"
+    },
+    {
+      "text": "Agendar Pelo WhatsApp",
+      "description1": "Consulte horários com o Vitor",
+      "description2": "Agende online ou em São Carlos",
+      "url": "https://psivitorcasale.com.br/#contato"
+    }
+  ],
+  "specificSitelinks": [
+    {
+      "text": "Consultório em São Carlos",
+      "description1": "Confira o endereço e como chegar",
+      "description2": "Atendimento presencial agendado",
+      "url": "https://psivitorcasale.com.br/#atendimento",
+      "adGroupIds": [
+        "208617203968"
+      ]
+    },
+    {
+      "text": "Terapia por Videochamada",
+      "description1": "Atendimento online com Vitor Casale",
+      "description2": "Consulte horários e agende",
+      "url": "https://psivitorcasale.com.br/#atendimento",
+      "adGroupIds": [
+        "206033897194",
+        "202224470399"
+      ]
+    }
+  ],
+  "presentialCallouts": [
+    "Presencial em São Carlos"
+  ],
+  "adGroups": [
+    {
+      "id": "208617203968",
+      "name": "01 | São Carlos | Presencial",
+      "intent": "Busca de psicólogo, consulta ou psicoterapia presencial em São Carlos.",
+      "keywords": [
+        "psicólogo são carlos",
+        "psicólogo presencial são carlos",
+        "consulta psicólogo são carlos",
+        "psicólogo particular são carlos",
+        "agendar psicólogo são carlos",
+        "psicoterapia são carlos"
+      ],
+      "brandExact": [
+        "vitor casale",
+        "psicólogo vitor casale"
+      ],
+      "negativePhrases": [
+        "online",
+        "on-line",
+        "on line",
+        "videochamada",
+        "ribeirão preto",
+        "ribeirao preto"
+      ],
+      "creatives": [
+        {
+          "label": "A | Consulta e agendamento",
+          "url": "https://psivitorcasale.com.br/#atendimento",
+          "path1": "psicologo",
+          "path2": "sao-carlos",
+          "headlines": [
+            "Psicólogo em São Carlos",
+            "Psicoterapia em São Carlos",
+            "Consulta Presencial",
+            "Consultório em São Carlos",
+            "Vitor Casale | Psicólogo",
+            "Psicólogo Particular",
+            "Agende Sua Primeira Sessão",
+            "Consulte os Horários",
+            "Psicólogo com Abordagem TCC",
+            "Sessões Individuais",
+            "Fale com Vitor no WhatsApp",
+            "Sigilo Profissional",
+            "Veja Onde Fica o Consultório",
+            "Atendimento com Agendamento",
+            "Conheça o Atendimento"
+          ],
+          "descriptions": [
+            "Vitor Casale, psicólogo. CRP 06/218150. Atendimento presencial em São Carlos.",
+            "Psicoterapia presencial em São Carlos com Vitor Casale. Psicólogo, CRP 06/218150.",
+            "Consulte horários e agende sua sessão individual. Veja o endereço do consultório.",
+            "Terapia Cognitivo-Comportamental. Converse sobre o que deseja cuidar na sua vida."
+          ]
+        },
+        {
+          "label": "B | Psicoterapia e confiança",
+          "url": "https://psivitorcasale.com.br/#sobre",
+          "path1": "sao-carlos",
+          "path2": "psicoterapia",
+          "headlines": [
+            "Psicoterapia Presencial",
+            "Seu Psicólogo em São Carlos",
+            "Vitor Casale em São Carlos",
+            "Terapia Individual com TCC",
+            "Marque uma Consulta",
+            "Converse com um Psicólogo",
+            "Saiba Como São as Sessões",
+            "Primeira Sessão de Terapia",
+            "Atendimento Psicológico",
+            "Terapia Presencial Individual",
+            "Informações Pelo WhatsApp",
+            "Conheça o Trabalho do Vitor",
+            "Agendamento Direto",
+            "Um Encontro para Falar de Você",
+            "Confira o Endereço"
+          ],
+          "descriptions": [
+            "Psicólogo Vitor Casale, CRP 06/218150. Sessões presenciais individuais em São Carlos.",
+            "Vitor Casale, psicólogo. CRP 06/218150. Consulte horários para atendimento presencial.",
+            "Conheça a proposta da TCC e tire suas dúvidas antes de começar o acompanhamento.",
+            "Marque uma conversa sobre o atendimento. Veja como chegar ao consultório em São Carlos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "206033897194",
+      "name": "02 | Ribeirão Preto | Online",
+      "intent": "Busca explícita de atendimento psicológico online associado a Ribeirão Preto.",
+      "keywords": [
+        "psicólogo online ribeirão preto",
+        "terapia online ribeirão preto",
+        "psicoterapia online ribeirão preto",
+        "consulta psicólogo online ribeirão preto",
+        "agendar terapia online ribeirão preto"
+      ],
+      "brandExact": [],
+      "negativePhrases": [
+        "presencial",
+        "são carlos",
+        "sao carlos"
+      ],
+      "creatives": [
+        {
+          "label": "A | Online para Ribeirão",
+          "url": "https://psivitorcasale.com.br/#atendimento",
+          "path1": "psicologo",
+          "path2": "ribeirao-online",
+          "headlines": [
+            "Psicólogo Online em Ribeirão",
+            "Terapia Online Ribeirão Preto",
+            "Agende Terapia Online",
+            "Psicólogo por Videochamada",
+            "Vitor Casale | Psicólogo",
+            "Sessões Individuais Online",
+            "Psicoterapia com TCC",
+            "Consulte Horários no WhatsApp",
+            "Sigilo Profissional",
+            "Converse com um Psicólogo",
+            "Seu Atendimento por Vídeo",
+            "Conheça o Processo de Terapia",
+            "Marque Sua Primeira Sessão",
+            "Psicoterapia Online Particular",
+            "Atendimento com Agendamento"
+          ],
+          "descriptions": [
+            "Vitor Casale, psicólogo. CRP 06/218150. Atendimento online para Ribeirão Preto.",
+            "Psicoterapia online com Vitor Casale, psicólogo. CRP 06/218150. Agende sua sessão.",
+            "Sessões individuais por videochamada. Consulte horários e fale pelo WhatsApp.",
+            "Conheça a abordagem TCC e tire suas dúvidas antes de iniciar o acompanhamento."
+          ]
+        },
+        {
+          "label": "B | Consulta online e processo",
+          "url": "https://psivitorcasale.com.br/#como-funciona",
+          "path1": "ribeirao-preto",
+          "path2": "terapia-online",
+          "headlines": [
+            "Consulta com Psicólogo Online",
+            "Online para Ribeirão Preto",
+            "Psicoterapia por Videochamada",
+            "Terapia com Vitor Casale",
+            "Reserve um Horário de Terapia",
+            "Comece Pela Primeira Sessão",
+            "Veja Como Funciona o Online",
+            "Terapia Cognitiva com TCC",
+            "Atendimento Individual Online",
+            "Converse Sobre Suas Questões",
+            "Informações Antes de Agendar",
+            "Fale Diretamente com o Vitor",
+            "Acompanhamento Psicológico",
+            "Escolha um Local Reservado",
+            "Agendamento Pelo WhatsApp"
+          ],
+          "descriptions": [
+            "Psicólogo Vitor Casale, CRP 06/218150. Psicoterapia online para Ribeirão Preto.",
+            "Atendimento por vídeo com Vitor Casale, psicólogo. CRP 06/218150. Consulte horários.",
+            "Faça suas sessões em um local reservado. Saiba como funciona o atendimento online.",
+            "Converse sobre o atendimento e agende pelo WhatsApp. Sessões com abordagem TCC."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "202224470399",
+      "name": "03 | Online SP | TCC",
+      "intent": "Busca de consulta online, agendamento ou psicólogo com TCC online no estado de São Paulo.",
+      "keywords": [
+        "psicólogo online",
+        "consulta psicólogo online",
+        "agendar psicólogo online",
+        "psicólogo online particular",
+        "terapia online com psicólogo",
+        "psicólogo tcc online",
+        "terapia cognitivo comportamental online"
+      ],
+      "brandExact": [],
+      "negativePhrases": [
+        "presencial",
+        "ribeirão preto",
+        "ribeirao preto"
+      ],
+      "creatives": [
+        {
+          "label": "A | Consulta online com TCC",
+          "url": "https://psivitorcasale.com.br/#sobre",
+          "path1": "psicologo",
+          "path2": "tcc-online",
+          "headlines": [
+            "Psicólogo Online",
+            "Psicólogo TCC Online",
+            "Agende Psicólogo Online",
+            "Terapia Cognitiva Online",
+            "Vitor Casale | Psicólogo",
+            "Psicoterapia Individual",
+            "Consulta Psicológica Online",
+            "TCC por Videochamada",
+            "Consulte Horários Disponíveis",
+            "Atendimento Online Particular",
+            "Terapia Online com Psicólogo",
+            "Fale Pelo WhatsApp",
+            "Saiba Como São as Sessões",
+            "Sua Primeira Sessão de Terapia",
+            "Conheça a Abordagem TCC"
+          ],
+          "descriptions": [
+            "Vitor Casale, psicólogo. CRP 06/218150. Psicoterapia online com abordagem TCC.",
+            "Atendimento online com Vitor Casale, psicólogo. CRP 06/218150. Consulte horários.",
+            "Agende sua sessão individual por videochamada. Converse sobre o atendimento no WhatsApp.",
+            "Conheça o trabalho com Terapia Cognitivo-Comportamental e saiba como começar."
+          ]
+        },
+        {
+          "label": "B | Agendamento e acompanhamento",
+          "url": "https://psivitorcasale.com.br/#contato",
+          "path1": "terapia-online",
+          "path2": "agendamento",
+          "headlines": [
+            "Agende Sua Sessão Online",
+            "Consulta Online com Psicólogo",
+            "Terapia com Abordagem TCC",
+            "Psicoterapia com Vitor Casale",
+            "Sessões por Videochamada",
+            "Atendimento Individual Online",
+            "Veja Como Iniciar a Terapia",
+            "Agende Diretamente no WhatsApp",
+            "Converse com o Psicólogo",
+            "Terapia Cognitiva Individual",
+            "Entenda o Processo Terapêutico",
+            "Informações Sobre as Sessões",
+            "Sigilo no Atendimento",
+            "Horários por Agendamento",
+            "Psicoterapia Online com TCC"
+          ],
+          "descriptions": [
+            "Psicólogo Vitor Casale, CRP 06/218150. Sessões individuais online com abordagem TCC.",
+            "Vitor Casale, psicólogo. CRP 06/218150. Consulte horários para psicoterapia online.",
+            "Faça terapia por vídeo em um local reservado. Tire suas dúvidas antes de agendar.",
+            "Um acompanhamento construído com você. Conheça a abordagem e marque sua primeira sessão."
+          ]
+        }
+      ]
+    }
+  ]
+}

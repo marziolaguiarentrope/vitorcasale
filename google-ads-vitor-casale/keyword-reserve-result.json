@@ -1,0 +1,492 @@
+{
+  "at": "2026-12-19T03:11:32.888Z",
+  "reason": "Google system serving status RARELY_SERVED; retain as a paused reserve rather than presenting as ready to serve",
+  "reserve": [
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/206033897194",
+        "id": "206033897194",
+        "name": "02 | Ribeirão Preto | Online"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/206033897194~438164773350",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "PHRASE",
+          "text": "psicoterapia online ribeirão preto"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/206033897194",
+        "id": "206033897194",
+        "name": "02 | Ribeirão Preto | Online"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/206033897194~818144414551",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "PHRASE",
+          "text": "consulta psicólogo online ribeirão preto"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/206033897194",
+        "id": "206033897194",
+        "name": "02 | Ribeirão Preto | Online"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/206033897194~1063360498526",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "EXACT",
+          "text": "psicoterapia online ribeirão preto"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/206033897194",
+        "id": "206033897194",
+        "name": "02 | Ribeirão Preto | Online"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/206033897194~1857170779183",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "PHRASE",
+          "text": "agendar terapia online ribeirão preto"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/206033897194",
+        "id": "206033897194",
+        "name": "02 | Ribeirão Preto | Online"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/206033897194~1927093596399",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "EXACT",
+          "text": "agendar terapia online ribeirão preto"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/206033897194",
+        "id": "206033897194",
+        "name": "02 | Ribeirão Preto | Online"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/206033897194~2005747254933",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "EXACT",
+          "text": "consulta psicólogo online ribeirão preto"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/208617203968",
+        "id": "208617203968",
+        "name": "01 | São Carlos | Presencial"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/208617203968~472533960382",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "EXACT",
+          "text": "psicólogo particular são carlos"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/208617203968",
+        "id": "208617203968",
+        "name": "01 | São Carlos | Presencial"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/208617203968~507814195090",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "PHRASE",
+          "text": "consulta psicólogo são carlos"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/208617203968",
+        "id": "208617203968",
+        "name": "01 | São Carlos | Presencial"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/208617203968~508501793643",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "PHRASE",
+          "text": "psicólogo particular são carlos"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/208617203968",
+        "id": "208617203968",
+        "name": "01 | São Carlos | Presencial"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/208617203968~769492803983",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "EXACT",
+          "text": "consulta psicólogo são carlos"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/208617203968",
+        "id": "208617203968",
+        "name": "01 | São Carlos | Presencial"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2378021004653",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "EXACT",
+          "text": "psicólogo presencial são carlos"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/208617203968",
+        "id": "208617203968",
+        "name": "01 | São Carlos | Presencial"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2440593858613",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "PHRASE",
+          "text": "agendar psicólogo são carlos"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/208617203968",
+        "id": "208617203968",
+        "name": "01 | São Carlos | Presencial"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2503049698021",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "PHRASE",
+          "text": "psicólogo presencial são carlos"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/208617203968",
+        "id": "208617203968",
+        "name": "01 | São Carlos | Presencial"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2518216078304",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "EXACT",
+          "text": "psicólogo vitor casale"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "APPROVED",
+        "negative": false
+      }
+    },
+    {
+      "adGroup": {
+        "resourceName": "customers/8525846956/adGroups/208617203968",
+        "id": "208617203968",
+        "name": "01 | São Carlos | Presencial"
+      },
+      "adGroupCriterion": {
+        "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2520253220061",
+        "status": "ENABLED",
+        "keyword": {
+          "matchType": "EXACT",
+          "text": "agendar psicólogo são carlos"
+        },
+        "systemServingStatus": "RARELY_SERVED",
+        "approvalStatus": "UNDER_REVIEW",
+        "negative": false
+      }
+    }
+  ],
+  "operations": [
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/206033897194~438164773350",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/206033897194~818144414551",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/206033897194~1063360498526",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/206033897194~1857170779183",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/206033897194~1927093596399",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/206033897194~2005747254933",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~472533960382",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~507814195090",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~508501793643",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~769492803983",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2378021004653",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2440593858613",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2503049698021",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2518216078304",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    },
+    {
+      "adGroupCriterionOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2520253220061",
+          "status": "PAUSED"
+        },
+        "updateMask": "status"
+      }
+    }
+  ],
+  "result": {
+    "mutateOperationResponses": [
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/206033897194~438164773350"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/206033897194~818144414551"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/206033897194~1063360498526"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/206033897194~1857170779183"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/206033897194~1927093596399"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/206033897194~2005747254933"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~472533960382"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~507814195090"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~508501793643"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~769492803983"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2378021004653"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2440593858613"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2503049698021"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2518216078304"
+        }
+      },
+      {
+        "adGroupCriterionResult": {
+          "resourceName": "customers/8525846956/adGroupCriteria/208617203968~2520253220061"
+        }
+      }
+    ]
+  }
+}

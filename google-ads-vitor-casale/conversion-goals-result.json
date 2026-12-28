@@ -1,0 +1,51 @@
+{
+  "changedAt": "2026-12-19T02:33:45.122Z",
+  "operations": [
+    {
+      "campaignConversionGoalOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/campaignConversionGoals/24648391196~PHONE_CALL_LEAD~CALL_FROM_ADS",
+          "biddable": false
+        },
+        "updateMask": "biddable"
+      }
+    },
+    {
+      "campaignConversionGoalOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/campaignConversionGoals/24648391196~SUBMIT_LEAD_FORM~WEBSITE",
+          "biddable": false
+        },
+        "updateMask": "biddable"
+      }
+    },
+    {
+      "campaignConversionGoalOperation": {
+        "update": {
+          "resourceName": "customers/8525846956/campaignConversionGoals/24648391196~CONTACT~WEBSITE",
+          "biddable": true
+        },
+        "updateMask": "biddable"
+      }
+    }
+  ],
+  "result": {
+    "mutateOperationResponses": [
+      {
+        "campaignConversionGoalResult": {
+          "resourceName": "customers/8525846956/campaignConversionGoals/24648391196~PHONE_CALL_LEAD~CALL_FROM_ADS"
+        }
+      },
+      {
+        "campaignConversionGoalResult": {
+          "resourceName": "customers/8525846956/campaignConversionGoals/24648391196~SUBMIT_LEAD_FORM~WEBSITE"
+        }
+      },
+      {
+        "campaignConversionGoalResult": {
+          "resourceName": "customers/8525846956/campaignConversionGoals/24648391196~CONTACT~WEBSITE"
+        }
+      }
+    ]
+  }
+}

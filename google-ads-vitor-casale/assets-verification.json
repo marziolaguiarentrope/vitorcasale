@@ -1,0 +1,305 @@
+[
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449860159803",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449860159803~STRUCTURED_SNIPPET",
+      "fieldType": "STRUCTURED_SNIPPET",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449860159803"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449690922908",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449690922908~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449690922908"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449860159569",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449860159569~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449860159569"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449860185336",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449860185336~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449860185336"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449860185363",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449860185363~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449860185363"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449860185381",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449860185381~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449860185381"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449860189176",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449860189176~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449860189176"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449690923379",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449690923379~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449690923379"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449790309775",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449790309775~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449790309775"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449790309994",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449790309994~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449790309994"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449790310201",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449790310201~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449790310201"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449790310207",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449790310207~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449790310207"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449790310282",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449790310282~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449790310282"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449790310294",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449790310294~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449790310294"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449790310297",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449790310297~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449790310297"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449790304795"
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449790304795~BUSINESS_NAME",
+      "fieldType": "BUSINESS_NAME",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449790304795"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/8525846956/campaigns/24648391196",
+      "id": "24648391196"
+    },
+    "asset": {
+      "resourceName": "customers/8525846956/assets/449790310351",
+      "policySummary": {
+        "reviewStatus": "REVIEW_IN_PROGRESS"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/8525846956/campaignAssets/24648391196~449790310351~CALL",
+      "fieldType": "CALL",
+      "status": "ENABLED",
+      "asset": "customers/8525846956/assets/449790310351"
+    }
+  }
+]

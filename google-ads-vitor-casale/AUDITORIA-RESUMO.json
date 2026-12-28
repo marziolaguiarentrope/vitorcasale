@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-12-19T03:11:34.319Z",
+  "campaignId": "24648391196",
+  "campaignName": "Vitor Casale | Pesquisa | São Paulo | Psicoterapia",
+  "status": "PAUSED",
+  "budgetBrlPerDay": 30,
+  "geography": "Estado de São Paulo",
+  "groups": [
+    {
+      "name": "01 | São Carlos | Presencial",
+      "id": "208617203968",
+      "ads": 2,
+      "activeKeywords": 5
+    },
+    {
+      "name": "02 | Ribeirão Preto | Online",
+      "id": "206033897194",
+      "ads": 2,
+      "activeKeywords": 4
+    },
+    {
+      "name": "03 | Online SP | TCC",
+      "id": "202224470399",
+      "ads": 2,
+      "activeKeywords": 14
+    }
+  ],
+  "responsiveSearchAds": 6,
+  "activeKeywords": 23,
+  "matchCounts": {
+    "EXACT": 12,
+    "PHRASE": 11
+  },
+  "approvalCounts": {
+    "UNDER_REVIEW": 18,
+    "APPROVED": 5
+  },
+  "strengthCounts": {
+    "PENDING": 6
+  },
+  "pausedLowVolumeReserve": 15,
+  "campaignNegatives": 69,
+  "routingNegatives": 12,
+  "uniqueAssetCount": 20,
+  "sitelinks": 8,
+  "callouts": 9,
+  "metrics": {
+    "clicks": "0",
+    "conversions": 0,
+    "costMicros": "0",
+    "impressions": "0"
+  },
+  "httpsStatus": "ERR_TLS_CERT_ALTNAME_INVALID observed during this audit; fix before activation",
+  "conversionTagStatus": "Prepared, not installed on the public site by this work"
+}

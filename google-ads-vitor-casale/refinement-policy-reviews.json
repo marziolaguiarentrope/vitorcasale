@@ -1,0 +1,52 @@
+[
+  {
+    "keyword": "agendar psicólogo são carlos",
+    "keys": [
+      {
+        "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+        "violatingText": "agendar psicólogo são carlos"
+      }
+    ],
+    "source": "Exemptible finding returned by Google during validation of this refinement"
+  },
+  {
+    "keyword": "psicoterapia online ribeirão preto",
+    "keys": [
+      {
+        "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+        "violatingText": "psicoterapia online ribeirão preto"
+      }
+    ],
+    "source": "Exemptible finding returned by Google during validation of this refinement"
+  },
+  {
+    "keyword": "consulta psicólogo online ribeirão preto",
+    "keys": [
+      {
+        "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+        "violatingText": "consulta psicólogo online ribeirão preto"
+      }
+    ],
+    "source": "Exemptible finding returned by Google during validation of this refinement"
+  },
+  {
+    "keyword": "consulta psicólogo online",
+    "keys": [
+      {
+        "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+        "violatingText": "consulta psicólogo online"
+      }
+    ],
+    "source": "Exemptible finding returned by Google during validation of this refinement"
+  },
+  {
+    "keyword": "agendar psicólogo online",
+    "keys": [
+      {
+        "policyName": "HEALTH_IN_PERSONALIZED_ADS",
+        "violatingText": "agendar psicólogo online"
+      }
+    ],
+    "source": "Exemptible finding returned by Google during validation of this refinement"
+  }
+]
